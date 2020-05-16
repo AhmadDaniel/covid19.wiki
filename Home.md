@@ -14,4 +14,8 @@ For reports please follow <a href="https://ahmaddaniel.github.io/covid19">this l
             <td><img src="https://raw.githubusercontent.com/AhmadDaniel/covid19/master/thumbnails/02.png" /></td>
             <td><img src="https://raw.githubusercontent.com/AhmadDaniel/covid19/master/thumbnails/03.png" /></td>
         </tr>
+<tr>
+            <td><img src="https://raw.githubusercontent.com/AhmadDaniel/covid19/master/thumbnails/05.png" /></td>
+            <td><img src="https://raw.githubusercontent.com/AhmadDaniel/covid19/master/thumbnails/06.png" /></td>
+        </tr>
 </table>
